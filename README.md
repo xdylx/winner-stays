@@ -4,7 +4,7 @@ A cel-shaded street basketball game for Windows. Build your player, earn badges,
 
 ## Download
 
-**[Download Hoop With Your Friends for Windows](https://github.com/xdylx/winner-stays/releases/latest/download/Winner.Stays.Setup.exe)** (about 104 MB)
+**[Download Hoop With Your Friends for Windows](https://github.com/xdylx/winner-stays/releases/latest/download/Hoop.With.Your.Friends.Setup.exe)** (about 119 MB)
 
 1. Open the file you downloaded.
 2. Windows may show a blue "Windows protected your PC" screen, because the installer isn't signed. Click **More info**, then **Run anyway**.
